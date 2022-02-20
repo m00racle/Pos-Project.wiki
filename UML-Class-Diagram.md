@@ -11,8 +11,8 @@ This will make it easier as I will have better guidelines at least on how to bui
 1. derived attribute is variable that does not have initial value and not initialized but derived later. This attribute use / in fron of its name.
 1. Initiated attributes are variables that its values determined (initialized) when an object based on its class is instantiated.
 1. thus it is not required to define init operation in the operation list.
-1. <<get>> put in front of attribute declaration to indicate the attribute will have getter operation.
-1. <<set>> put in front of attribute declaration to indicate the attribute will have setter operation.
+1. << get >> put in front of attribute declaration to indicate the attribute will have getter operation.
+1. << set >> put in front of attribute declaration to indicate the attribute will have setter operation.
 1. <<get/set>> put in front of attribute declaration to indicate the attribute will have getter and setter operations.
 
 ## RECOMMENDATIONS
